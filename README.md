@@ -32,10 +32,7 @@
     <img width="800" src="https://github-readme-activity-graph.vercel.app/graph?username=xuegao2005&theme=github-compact&hide_border=true&area=true&custom_title=Activity%20Graph" alt="Activity Graph" title="Activity Graph" />
 </p>
 
-<p align="center">
-    <!-- https://github.com/LelouchFR/skill-icons -->
-    <img width="800" src="https://go-skill-icons.vercel.app/api/icons?i=py,cpp,java,c,go,js,css,html&titles=true" alt="Skill Icons" title="Skill Icons">
-</p>
+
 
 
 
